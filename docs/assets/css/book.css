@@ -1528,6 +1528,7 @@ body {
   font-weight: 700;
   line-height: 1.35;
   text-align: center;
+  text-wrap: balance;
   letter-spacing: 0.02em;
   margin: 0 0 0.5rem;
   border: none;
@@ -1583,19 +1584,25 @@ body {
 }
 
 .vol-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 1.1rem;
-  margin: 3.4rem 0 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.25rem;
+  margin: 3.2rem 0 2rem;
   text-align: left;
 }
 
 .vol-card {
-  display: block;
+  display: flex;
+  flex-direction: column;
+  flex: 0 1 250px;
+  max-width: 250px;
+  min-height: 318px;
   border: 1px solid var(--book-rule) !important;
   border-radius: 3px;
-  padding: 1.35rem 1.4rem 1.5rem;
+  padding: 1.5rem 1.6rem 1.55rem;
   text-decoration: none !important;
+  color: var(--book-ink);
   transition: border-color 0.18s, transform 0.18s, box-shadow 0.18s;
   background: var(--md-default-bg-color);
 }
@@ -1606,35 +1613,93 @@ body {
   box-shadow: 0 6px 18px #1e2d3c14;
 }
 
+.vol-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
 .vol-no {
   font-family: var(--book-sans);
-  font-size: 11.5px;
-  letter-spacing: 0.3em;
+  font-size: 11px;
+  letter-spacing: 0.22em;
   color: var(--book-faint);
-  margin-bottom: 0.5rem;
+  padding-top: 0.35rem;
+}
+
+.vol-num {
+  font-family: var(--book-sans);
+  font-size: 3.5rem;
+  line-height: 0.75;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  color: var(--book-rule);
+  opacity: 0.55;
+  user-select: none;
 }
 
 .vol-title {
   font-family: var(--book-sans);
-  font-size: 1.16rem;
+  font-size: 1.55rem;
   font-weight: 700;
+  letter-spacing: 0.02em;
   color: var(--book-ink);
-  margin-bottom: 0.3rem;
+  margin-top: 1rem;
 }
 
 .vol-en {
   font-family: var(--book-serif);
   font-style: italic;
-  font-size: 0.82rem;
+  font-size: 0.92rem;
   color: var(--book-muted);
-  margin-bottom: 0.75rem;
+  margin-top: 0.45rem;
 }
 
-.vol-chap {
-  font-family: var(--book-serif);
-  font-size: 0.85rem;
+.vol-rule {
+  border-top: 1px dashed var(--book-rule);
+  margin: 1.35rem 0 1.05rem;
+}
+
+.vol-stats {
+  font-family: var(--book-sans);
+  font-size: 0.95rem;
   color: var(--book-muted);
-  line-height: 1.75;
+}
+
+.vol-stats b {
+  color: var(--book-accent);
+  font-size: 1.08rem;
+  font-weight: 700;
+}
+
+.vol-dot {
+  margin: 0 0.45em;
+  color: var(--book-faint);
+}
+
+.vol-range {
+  font-family: var(--book-serif);
+  font-size: 0.82rem;
+  color: var(--book-faint);
+  margin-top: 0.5rem;
+}
+
+.vol-link {
+  margin-top: auto;
+  padding-top: 1.4rem;
+  font-family: var(--book-sans);
+  font-size: 0.9rem;
+  color: var(--book-accent);
+}
+
+.vol-link span {
+  display: inline-block;
+  transition: transform 0.18s;
+}
+
+.vol-card:hover .vol-link span {
+  transform: translateX(4px);
 }
 
 .cover-stats {

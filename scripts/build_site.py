@@ -172,18 +172,30 @@ def write_chapters(book):
     return info
 
 
-def build_volume_cards(book):
+def _vol_words(n):
+    return "%.1f 万字" % (n / 10000)
+
+
+def build_volume_cards(book, info):
     cards = []
     for vi, vol in enumerate(book["volumes"]):
         chapters = [c for c in book["chapters"] if c["vol"] == vi]
         if not chapters:
             continue
-        items = "<br>".join("第 %d 章　%s" % (c["num"], html.escape(c["zh"])) for c in chapters)
+        nums = [c["num"] for c in chapters]
+        rng = ("第 %d 章" % nums[0]) if len(nums) == 1 else ("第 %d–%d 章" % (nums[0], nums[-1]))
+        words = sum(info.get(n, {}).get("stats", {}).get("cjk", 0) for n in nums)
         cards.append(
             '<a class="vol-card" href="chapters/%s/">'
-            '<div class="vol-no">%s</div><div class="vol-title">%s</div>'
-            '<div class="vol-en">%s</div><div class="vol-chap">%s</div></a>'
-            % (chapter_slug(chapters[0]), vol["no"], html.escape(vol["zh"]), html.escape(vol["en"]), items)
+            '<div class="vol-top"><span class="vol-no">第 %d 卷</span><span class="vol-num">%02d</span></div>'
+            '<div class="vol-title">%s</div>'
+            '<div class="vol-en">%s</div>'
+            '<div class="vol-rule"></div>'
+            '<div class="vol-stats"><b>%d</b> 章 <span class="vol-dot">·</span> <b>%s</b></div>'
+            '<div class="vol-range">%s</div>'
+            '<div class="vol-link">开始阅读 <span>→</span></div></a>'
+            % (chapter_slug(chapters[0]), vi + 1, vi + 1, html.escape(vol["zh"]),
+               html.escape(vol["en"]), len(nums), _vol_words(words), rng)
         )
     return "\n".join(cards)
 
@@ -193,11 +205,15 @@ def build_stats(book, info):
     figs = sum(v["stats"]["figures"] for v in info.values())
     tables = sum(v["stats"]["tables"] for v in info.values())
     secs = sum(1 for v in info.values() for s in v["sections"] if s["level"] == 2 and SEC_RE.match(s["text"]))
-    return (
-        "<span><b>%d</b> 章</span><span><b>%d</b> 节</span><span><b>%.1f</b> 万字</span>"
-        "<span><b>%d</b> 幅插图</span><span><b>%d</b> 张表格</span>"
-        % (len(book["chapters"]), secs, total / 10000, figs, tables)
-    )
+    parts = [
+        "<span><b>%d</b> 章</span>" % len(book["chapters"]),
+        "<span><b>%.1f</b> 万字</span>" % (total / 10000),
+    ]
+    if figs:
+        parts.append("<span><b>%d</b> 幅插图</span>" % figs)
+    if tables:
+        parts.append("<span><b>%d</b> 张表格</span>" % tables)
+    return "".join(parts)
 
 
 def update_region(text, start, end, payload):
@@ -339,7 +355,7 @@ def main():
     index = DOCS / "index.md"
     if index.exists():
         text = index.read_text(encoding="utf-8")
-        text = update_region(text, "<!-- VOLUMES:START -->", "<!-- VOLUMES:END -->", build_volume_cards(book))
+        text = update_region(text, "<!-- VOLUMES:START -->", "<!-- VOLUMES:END -->", build_volume_cards(book, info))
         text = update_region(text, "<!-- STATS:START -->", "<!-- STATS:END -->", build_stats(book, info))
         index.write_text(text, encoding="utf-8")
     sync_images()
