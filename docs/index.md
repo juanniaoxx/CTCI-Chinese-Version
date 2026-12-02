@@ -19,13 +19,13 @@ hide:
 <a class="vol-card" href="chapters/ch01/"><div class="vol-top"><span class="vol-no">第 1 卷</span><span class="vol-num">01</span></div><div class="vol-title">前言</div><div class="vol-en">Front Matter</div><div class="vol-rule"></div><div class="vol-stats"><b>1</b> 章 <span class="vol-dot">·</span> <b>0.2 万字</b></div><div class="vol-range">第 1 章</div><div class="vol-link">开始阅读 <span>→</span></div></a>
 <a class="vol-card" href="chapters/ch02/"><div class="vol-top"><span class="vol-no">第 2 卷</span><span class="vol-num">02</span></div><div class="vol-title">面试准备</div><div class="vol-en">Interview Preparation</div><div class="vol-rule"></div><div class="vol-stats"><b>8</b> 章 <span class="vol-dot">·</span> <b>5.1 万字</b></div><div class="vol-range">第 2–9 章</div><div class="vol-link">开始阅读 <span>→</span></div></a>
 <a class="vol-card" href="chapters/ch10/"><div class="vol-top"><span class="vol-no">第 3 卷</span><span class="vol-num">03</span></div><div class="vol-title">面试题</div><div class="vol-en">Interview Questions</div><div class="vol-rule"></div><div class="vol-stats"><b>17</b> 章 <span class="vol-dot">·</span> <b>4.8 万字</b></div><div class="vol-range">第 10–26 章</div><div class="vol-link">开始阅读 <span>→</span></div></a>
-<a class="vol-card" href="chapters/ch27/"><div class="vol-top"><span class="vol-no">第 4 卷</span><span class="vol-num">04</span></div><div class="vol-title">题解</div><div class="vol-en">Solutions</div><div class="vol-rule"></div><div class="vol-stats"><b>17</b> 章 <span class="vol-dot">·</span> <b>15.6 万字</b></div><div class="vol-range">第 27–43 章</div><div class="vol-link">开始阅读 <span>→</span></div></a>
+<a class="vol-card" href="chapters/ch27/"><div class="vol-top"><span class="vol-no">第 4 卷</span><span class="vol-num">04</span></div><div class="vol-title">题解</div><div class="vol-en">Solutions</div><div class="vol-rule"></div><div class="vol-stats"><b>17</b> 章 <span class="vol-dot">·</span> <b>15.7 万字</b></div><div class="vol-range">第 27–43 章</div><div class="vol-link">开始阅读 <span>→</span></div></a>
 <a class="vol-card" href="chapters/ch44/"><div class="vol-top"><span class="vol-no">第 5 卷</span><span class="vol-num">05</span></div><div class="vol-title">进阶与附录</div><div class="vol-en">Advanced Topics and Appendices</div><div class="vol-rule"></div><div class="vol-stats"><b>7</b> 章 <span class="vol-dot">·</span> <b>4.1 万字</b></div><div class="vol-range">第 44–50 章</div><div class="vol-link">开始阅读 <span>→</span></div></a>
 <!-- VOLUMES:END -->
 </div>
 <div class="cover-stats">
 <!-- STATS:START -->
-<span><b>50</b> 章</span><span><b>29.8</b> 万字</span><span><b>82</b> 张表格</span>
+<span><b>50</b> 章</span><span><b>29.8</b> 万字</span><span><b>103</b> 幅插图</span><span><b>82</b> 张表格</span>
 <!-- STATS:END -->
 </div>
 <div class="cover-actions">

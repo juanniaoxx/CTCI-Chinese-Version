@@ -1,7 +1,6 @@
 .venv/
 site/
 work/
-images/
 docs/images/
 __pycache__/
 *.pyc
