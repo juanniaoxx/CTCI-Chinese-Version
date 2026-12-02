@@ -1,0 +1,65 @@
+book:
+  title: 破解编程面试：189 道编程题与解答
+  en_title: Cracking the Coding Interview, 6th Edition
+  edition: 第六版
+  authors: Gayle Laakmann McDowell
+  publisher: CareerCup
+  site_url: https://juanniaoxx.github.io/CTCI-Chinese-Version/
+  repo: ""
+volumes:
+  - {"no": "第一卷", zh: "前言", en: "Front Matter"}
+  - {"no": "第二卷", zh: "面试准备", en: "Interview Preparation"}
+  - {"no": "第三卷", zh: "面试题", en: "Interview Questions"}
+  - {"no": "第四卷", zh: "题解", en: "Solutions"}
+  - {"no": "第五卷", zh: "进阶与附录", en: "Advanced Topics and Appendices"}
+chapters:
+  - {num: 1, src: c1.md, vol: 0, zh: "前言与导读", en: "Foreword & Introduction", pages: "12-14", orig_label: "原书前言与导言"}
+  - {num: 2, src: c2.md, vol: 1, zh: "面试流程", en: "The Interview Process", pages: "15-18", orig_label: "原书第 I 卷"}
+  - {num: 3, src: c3.md, vol: 1, zh: "幕后", en: "Behind the Scenes", pages: "19-25", orig_label: "原书第 II 卷"}
+  - {num: 4, src: c4.md, vol: 1, zh: "特殊情况", en: "Special Situations", pages: "26-36", orig_label: "原书第 III 卷"}
+  - {num: 5, src: c5.md, vol: 1, zh: "面试之前", en: "Before the Interview", pages: "37-42", orig_label: "原书第 IV 卷"}
+  - {num: 6, src: c6.md, vol: 1, zh: "行为问题", en: "Behavioral Questions", pages: "43-48", orig_label: "原书第 V 卷"}
+  - {num: 7, src: c7.md, vol: 1, zh: "大 O 记号", en: "Big O", pages: "49-70", orig_label: "原书第 VI 卷"}
+  - {num: 8, src: c8.md, vol: 1, zh: "技术问题", en: "Technical Questions", pages: "71-92", orig_label: "原书第 VII 卷"}
+  - {num: 9, src: c9.md, vol: 1, zh: "Offer 与之后", en: "The Offer and Beyond", pages: "93-97", orig_label: "原书第 VIII 卷"}
+  - {num: 10, src: c10.md, vol: 2, zh: "题目：数组与字符串", en: "Arrays and Strings", pages: "99-102", orig_label: "原书第 1 章"}
+  - {num: 11, src: c11.md, vol: 2, zh: "题目：链表", en: "Linked Lists", pages: "103-106", orig_label: "原书第 2 章"}
+  - {num: 12, src: c12.md, vol: 2, zh: "题目：栈与队列", en: "Stacks and Queues", pages: "107-110", orig_label: "原书第 3 章"}
+  - {num: 13, src: c13.md, vol: 2, zh: "题目：树与图", en: "Trees and Graphs", pages: "111-122", orig_label: "原书第 4 章"}
+  - {num: 14, src: c14.md, vol: 2, zh: "题目：位操作", en: "Bit Manipulation", pages: "123-127", orig_label: "原书第 5 章"}
+  - {num: 15, src: c15.md, vol: 2, zh: "题目：数学与逻辑谜题", en: "Math and Logic Puzzles", pages: "128-135", orig_label: "原书第 6 章"}
+  - {num: 16, src: c16.md, vol: 2, zh: "题目：面向对象设计", en: "Object-Oriented Design", pages: "136-140", orig_label: "原书第 7 章"}
+  - {num: 17, src: c17.md, vol: 2, zh: "题目：递归与动态规划", en: "Recursion and Dynamic Programming", pages: "141-147", orig_label: "原书第 8 章"}
+  - {num: 18, src: c18.md, vol: 2, zh: "题目：系统设计与可扩展性", en: "System Design and Scalability", pages: "148-156", orig_label: "原书第 9 章"}
+  - {num: 19, src: c19.md, vol: 2, zh: "题目：排序与查找", en: "Sorting and Searching", pages: "157-162", orig_label: "原书第 10 章"}
+  - {num: 20, src: c20.md, vol: 2, zh: "题目：测试", en: "Testing", pages: "163-168", orig_label: "原书第 11 章"}
+  - {num: 21, src: c21.md, vol: 2, zh: "题目：C 与 C++", en: "C and C++", pages: "169-175", orig_label: "原书第 12 章"}
+  - {num: 22, src: c22.md, vol: 2, zh: "题目：Java", en: "Java", pages: "176-179", orig_label: "原书第 13 章"}
+  - {num: 23, src: c23.md, vol: 2, zh: "题目：数据库", en: "Databases", pages: "180-184", orig_label: "原书第 14 章"}
+  - {num: 24, src: c24.md, vol: 2, zh: "题目：线程与锁", en: "Threads and Locks", pages: "185-191", orig_label: "原书第 15 章"}
+  - {num: 25, src: c25.md, vol: 2, zh: "题目：中等难度", en: "Moderate", pages: "192-196", orig_label: "原书第 16 章"}
+  - {num: 26, src: c26.md, vol: 2, zh: "题目：高难度", en: "Hard", pages: "197-201", orig_label: "原书第 17 章"}
+  - {num: 27, src: c27.md, vol: 3, zh: "题解：数组与字符串", en: "Solutions to Arrays and Strings", pages: "203-218", orig_label: "原书第 1 章题解"}
+  - {num: 28, src: c28.md, vol: 3, zh: "题解：链表", en: "Solutions to Linked Lists", pages: "219-237", orig_label: "原书第 2 章题解"}
+  - {num: 29, src: c29.md, vol: 3, zh: "题解：栈与队列", en: "Solutions to Stacks and Queues", pages: "238-251", orig_label: "原书第 3 章题解"}
+  - {num: 30, src: c30.md, vol: 3, zh: "题解：树与图", en: "Solutions to Trees and Graphs", pages: "252-286", orig_label: "原书第 4 章题解"}
+  - {num: 31, src: c31.md, vol: 3, zh: "题解：位操作", en: "Solutions to Bit Manipulation", pages: "287-299", orig_label: "原书第 5 章题解"}
+  - {num: 32, src: c32.md, vol: 3, zh: "题解：数学与逻辑谜题", en: "Solutions to Math and Logic Puzzles", pages: "300-315", orig_label: "原书第 6 章题解"}
+  - {num: 33, src: c33.md, vol: 3, zh: "题解：面向对象设计", en: "Solutions to Object-Oriented Design", pages: "316-352", orig_label: "原书第 7 章题解"}
+  - {num: 34, src: c34.md, vol: 3, zh: "题解：递归与动态规划", en: "Solutions to Recursion and Dynamic Programming", pages: "353-382", orig_label: "原书第 8 章题解"}
+  - {num: 35, src: c35.md, vol: 3, zh: "题解：系统设计与可扩展性", en: "Solutions to System Design and Scalability", pages: "383-406", orig_label: "原书第 9 章题解"}
+  - {num: 36, src: c36.md, vol: 3, zh: "题解：排序与查找", en: "Solutions to Sorting and Searching", pages: "407-427", orig_label: "原书第 10 章题解"}
+  - {num: 37, src: c37.md, vol: 3, zh: "题解：测试", en: "Solutions to Testing", pages: "428-432", orig_label: "原书第 11 章题解"}
+  - {num: 38, src: c38.md, vol: 3, zh: "题解：C 与 C++", en: "Solutions to C and C++", pages: "433-443", orig_label: "原书第 12 章题解"}
+  - {num: 39, src: c39.md, vol: 3, zh: "题解：Java", en: "Solutions to Java", pages: "444-451", orig_label: "原书第 13 章题解"}
+  - {num: 40, src: c40.md, vol: 3, zh: "题解：数据库", en: "Solutions to Databases", pages: "452-457", orig_label: "原书第 14 章题解"}
+  - {num: 41, src: c41.md, vol: 3, zh: "题解：线程与锁", en: "Solutions to Threads and Locks", pages: "458-472", orig_label: "原书第 15 章题解"}
+  - {num: 42, src: c42.md, vol: 3, zh: "题解：中等难度", en: "Solutions to Moderate", pages: "473-540", orig_label: "原书第 16 章题解"}
+  - {num: 43, src: c43.md, vol: 3, zh: "题解：高难度", en: "Solutions to Hard", pages: "541-638", orig_label: "原书第 17 章题解"}
+  - {num: 44, src: c44.md, vol: 4, zh: "进阶话题", en: "Advanced Topics", pages: "639-654", orig_label: "原书第 XI 卷"}
+  - {num: 45, src: c45.md, vol: 4, zh: "代码库", en: "Code Library", pages: "655-662", orig_label: "原书第 XII 卷"}
+  - {num: 46, src: c46.md, vol: 4, zh: "提示：数据结构", en: "Hints for Data Structures", pages: "663-672", orig_label: "原书第 XIII 卷"}
+  - {num: 47, src: c47.md, vol: 4, zh: "提示：概念与算法", en: "Hints for Concepts and Algorithms", pages: "673-686", orig_label: "原书第 XIII 卷"}
+  - {num: 48, src: c48.md, vol: 4, zh: "提示：知识型问题", en: "Hints for Knowledge-Based Questions", pages: "687-689", orig_label: "原书第 XIII 卷"}
+  - {num: 49, src: c49.md, vol: 4, zh: "提示：附加复习题", en: "Hints for Additional Review Problems", pages: "690-706", orig_label: "原书第 XIII 卷"}
+  - {num: 50, src: c50.md, vol: 4, zh: "关于作者", en: "About the Author", pages: "707-708", orig_label: "原书第 XIV 卷"}

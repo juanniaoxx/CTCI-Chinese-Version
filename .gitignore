@@ -1,0 +1,10 @@
+.venv/
+site/
+work/
+images/
+docs/images/
+__pycache__/
+*.pyc
+.DS_Store
+*.pdf
+ocr_page.png
