@@ -272,10 +272,10 @@ database query	数据库查询		23
 threads and locks	线程与锁		24
 moderate	中等难度		25
 hard	高难度		26
-advanced topics	进阶话题		44
-useful math	实用数学		44
-code library	代码库		45
-about the author	关于作者		50
+advanced topics	进阶话题		27
+useful math	实用数学		27
+code library	代码库		28
+about the author	关于作者		29
 powers of 2	2 的幂		7
 perfect square	完全平方数	存在整数平方根的数	7
 integer division	整数除法		7
@@ -308,154 +308,154 @@ eight queens	八皇后	题 8.12 标题	17
 stack of boxes	箱子堆	题 8.13 标题	17
 boolean evaluation	布尔求值	题 8.14 标题	17
 off limits	禁区	书作 "off limits"	17
-carry	进位	加法中向高位的进位	28
-padding	填充	用 0 补齐较短的链表	28
-double pointer	双重指针	C/C++ 中指向指针的指针，用于向上回传节点	28
-first common ancestor	首个公共祖先	题 4.8 标题	30
-ancestor	祖先		30
-cover	覆盖	判断某节点是否位于另一节点的子树中	30
-weave	编织	按保持各自相对顺序的方式交错合并两个数组	30
-prepend	放到最前面	把元素加到数组开头	30
-BST sequence	BST 序列	题 4.9 标题	30
-asymptotic runtime	渐进运行时间		30
-incoming edge	入边		30
-outgoing edge	出边		30
-build order	构建顺序		30
-paths with sum	路径求和	题 4.12 标题	30
-running sum	运行和	从起点到当前元素的值之和	30
-contiguous subsequence	连续子序列		30
-file system	文件系统	内存中模拟的目录与文件结构	33
-in-memory	内存中的	数据存放在内存而非磁盘	33
-directory	目录	文件系统中容纳文件与子目录的节点	33
-entry	条目	File 与 Directory 的共同父类 Entry	33
-key-value lookup	键值查找	按键检索值的数据结构	33
-end-of-day	日终	指交易日收盘时的数据	35
-client	客户端	调用服务的一方	35
-feed	数据馈送	持续向外提供数据的流	35
-proposal	提案	系统设计题中给出的候选方案	35
-parsing	解析	从文本中提取结构化信息	35
-parser	解析器	执行解析的程序或组件	35
-rollback	回滚	把数据恢复到先前状态	35
-web service	Web 服务	通过 HTTP 等协议对外提供的数据接口	35
-data model	数据模型	描述数据组织方式的模型	35
-bidirectional breadth-first search	双向广度优先搜索	从源点与终点同时做 BFS，相遇即得路径	35
-degree of separation	分隔度	社交图中两人之间的跳数	35
-machine jump	机器跳转	在多机集群中从一台机器转到另一台机器查询	35
-crawl	爬取	网络爬虫抓取页面的动作	35
-infinite loop	无限循环	爬虫沿环反复抓取同一批页面	35
-signature	签名	由页面内容片段与 URL 生成的标识	35
-deprioritize	降低优先级	把页面排到队列靠后的位置	35
-intranet	内网	组织内部的私有网络	35
-rank	秩	一个数字 x 的秩即小于或等于 x 的值的个数	36
-stream	数据流	不断到来的一串数据	36
-peak	峰	大于或等于相邻整数的元素	36
-valley	谷	小于或等于相邻整数的元素	36
-alternating sequence	交替序列	峰与谷交替出现的排列	36
-suboptimal solution	次优解法	尚未达到最优复杂度的解法	36
-unbalanced tree	非平衡树	左右子树高度相差较大的树	36
-left subtree	左子树	节点左下方的那棵子树	36
-private constructor	私有构造函数		39
-inner class	内部类	定义在另一个类内部的类	39
-finally block	finally 块	try/catch 之后总会执行的代码块	39
-finally keyword	finally 关键字		39
-finalize()	finalize() 方法	垃圾回收前由垃圾回收器调用	39
-garbage collector	垃圾回收器		39
-type erasure	类型擦除	Java 泛型在编译期擦除类型参数	39
-parameterized type	参数化类型	如 List<String>	39
-type parameter	类型参数	如 MyClass<Foo> 中的 Foo	39
-byte code	字节码		39
-syntactic sugar	语法糖		39
-static variable	静态变量		39
-primitive type	基本类型	如 int、double	39
-access modifier	访问修饰符	public/private 等	39
-object reflection	对象反射	运行时检视并操作类与对象	39
-lambda expression	Lambda 表达式	Java 8 引入	39
-predicate	谓词	java.util.function.Predicate	39
-thread safety	线程安全	多线程访问共享数据而不出错的性质	41
-lock ownership	锁的所有权	Java 中锁归执行加锁的那个线程所有	41
-synchronized method	同步方法	用 synchronized 修饰的方法，同一实例同时只能有一个在执行	41
-ReentrantLock	可重入锁	Java 的可重入锁实现，代码中保留原文	41
-multithreaded	多线程		41
-single threaded	单线程		41
-complement	补数	两数之和问题中的 z - x	42
-pairs with sum	求和为定值的数对	题 16.24 标题	42
-LRU cache	LRU 缓存	最近最少使用缓存，题 16.25 标题	42
-least recently used	最近最少使用	LRU 的淘汰依据	42
-evict	淘汰	容量满时移除条目	42
-eviction	淘汰	同上，名词形式	42
-timestamp	时间戳		42
-calculator	计算器	题 16.26 标题	42
-arithmetic equation	算术等式	由正整数与 +、-、*、/ 组成的式子	42
-operator	运算符	代码标识符 Operator 保留原文	42
-term	项	表达式中的一个数及其前面的运算符	42
-cluster	簇	连续的乘除项组成的一组	42
-collapse	折叠	把栈顶两数与一个运算符归并成一个值	42
-priority	优先级	乘法/除法高于加法/减法	42
-parse	解析	把字符串转成数据结构	42
-word frequency	单词频率	单词在书中出现的次数	42
-single query	单次查询	只查一次的调用方式	42
-repetitive query	重复查询	反复多次的调用方式	42
-pre-processing	预处理	正式查询之前先建立索引或表	42
-in place	原地	不使用额外存储的交换/重排	42
-line segment	线段	由起点和终点确定的一段直线	42
-slope	斜率		42
-y-intercept	y 轴截距	直线与 y 轴交点的纵坐标	42
-point of intersection	交点		42
-tic-tac-toe	井字棋		42
-tic tac win	井字棋获胜	题 16.4 标题	42
-board	棋盘		42
-diagonal	对角线		42
-base 3	三进制		42
-ordinal	序号	枚举值的序号方法 ordinal()	42
-iterator	迭代器		42
-hard coded	硬编码		42
-add without plus	不用加号做加法	题 17.1 标题	43
-shuffle	洗牌		43
-perfect shuffle	完美洗牌	52! 种排列等概率	43
-random number generator	随机数生成器		43
-random set	随机集合	题 17.3 标题	43
-missing number	缺失的数字	题 17.4 标题	43
-least significant bit	最低有效位	LSB₁	43
-second least significant bit	次低有效位	LSB₂	43
-letters and numbers	字母与数字	题 17.5 标题	43
-subarray	子数组		43
-delta	差值	字母累计数与数字累计数之差	43
-Base Case and Build	基本情况与构建法	递归解题策略	43
-mutually exclusive	互斥的	两个事件永不同时发生	47
-load testing	负载测试	题 11.4	47
-making change	找零	题 8.11 凑零钱问题	47
-exponential backoff	指数回退	按 2、4、8、16 倍增试探	47
-domino	多米诺骨牌	题 6.3 棋盘覆盖	47
-XOR	异或	按位异或运算	47
-quart	夸脱	容量单位，题 6.5 水罐问题	47
-quarter	25 美分硬币	美国硬币，题 8.11	47
-nickel	5 美分硬币	美国硬币，题 8.11	47
-dime	10 美分硬币	美国硬币，题 8.11	47
-penny	1 美分硬币	美国硬币，题 8.11	47
-Get Next	取下一个	题 5.4 解答中的辅助函数名	47
-Get Previous	取上一个	题 5.4 解答中的辅助函数名	47
-Approach 2	思路二	书中对同一道题的第二种解题思路	47
-bit vector class	位向量类	自己实现的位向量	47
-quicksort	快速排序		49
-diving board	跳水板	16.11 题中的道具	49
-connected subgraph	连通子图		49
-precomputation	预处理	与 preprocessing 同义，统一译"预处理"	49
-preprocessing	预处理		49
-quadratic formula	求根公式		49
-circular linked list	循环链表		49
-wrapper method	包装方法		49
-plank	木板	16.11 题中的道具	49
-water cell	水格	16.19 题中的单元格	49
-bar	柱子	17.21 题中的柱状条	49
-fully reduced	完全化简	兑换方案已化简到只剩一种确定的凑法	34
-histogram	直方图	17.21 题中的柱状图	49
-wildcard	通配符	17.22 题中的通配形式	49
-synonym	同义词	17.7 题	49
-suffix	后缀	17.17 题	49
-longest increasing subsequence	最长递增子序列	17.8 题	49
-majority element	多数元素	partA 作“众数元素”，第 43 章正文作“多数元素”，建议统一为“多数元素”	49
-appointment	预约	17.16 题；与第 43 章正文一致	49
-percentile	百分位	17.14 题	49
-similarity	相似度	17.26 题	49
-document	文档	17.26 题	49
-short-circuit	短路	16.20 题，指提前终止搜索	49
+carry	进位	加法中向高位的进位	11
+padding	填充	用 0 补齐较短的链表	11
+double pointer	双重指针	C/C++ 中指向指针的指针，用于向上回传节点	11
+first common ancestor	首个公共祖先	题 4.8 标题	13
+ancestor	祖先		13
+cover	覆盖	判断某节点是否位于另一节点的子树中	13
+weave	编织	按保持各自相对顺序的方式交错合并两个数组	13
+prepend	放到最前面	把元素加到数组开头	13
+BST sequence	BST 序列	题 4.9 标题	13
+asymptotic runtime	渐进运行时间		13
+incoming edge	入边		13
+outgoing edge	出边		13
+build order	构建顺序		13
+paths with sum	路径求和	题 4.12 标题	13
+running sum	运行和	从起点到当前元素的值之和	13
+contiguous subsequence	连续子序列		13
+file system	文件系统	内存中模拟的目录与文件结构	16
+in-memory	内存中的	数据存放在内存而非磁盘	16
+directory	目录	文件系统中容纳文件与子目录的节点	16
+entry	条目	File 与 Directory 的共同父类 Entry	16
+key-value lookup	键值查找	按键检索值的数据结构	16
+end-of-day	日终	指交易日收盘时的数据	18
+client	客户端	调用服务的一方	18
+feed	数据馈送	持续向外提供数据的流	18
+proposal	提案	系统设计题中给出的候选方案	18
+parsing	解析	从文本中提取结构化信息	18
+parser	解析器	执行解析的程序或组件	18
+rollback	回滚	把数据恢复到先前状态	18
+web service	Web 服务	通过 HTTP 等协议对外提供的数据接口	18
+data model	数据模型	描述数据组织方式的模型	18
+bidirectional breadth-first search	双向广度优先搜索	从源点与终点同时做 BFS，相遇即得路径	18
+degree of separation	分隔度	社交图中两人之间的跳数	18
+machine jump	机器跳转	在多机集群中从一台机器转到另一台机器查询	18
+crawl	爬取	网络爬虫抓取页面的动作	18
+infinite loop	无限循环	爬虫沿环反复抓取同一批页面	18
+signature	签名	由页面内容片段与 URL 生成的标识	18
+deprioritize	降低优先级	把页面排到队列靠后的位置	18
+intranet	内网	组织内部的私有网络	18
+rank	秩	一个数字 x 的秩即小于或等于 x 的值的个数	19
+stream	数据流	不断到来的一串数据	19
+peak	峰	大于或等于相邻整数的元素	19
+valley	谷	小于或等于相邻整数的元素	19
+alternating sequence	交替序列	峰与谷交替出现的排列	19
+suboptimal solution	次优解法	尚未达到最优复杂度的解法	19
+unbalanced tree	非平衡树	左右子树高度相差较大的树	19
+left subtree	左子树	节点左下方的那棵子树	19
+private constructor	私有构造函数		22
+inner class	内部类	定义在另一个类内部的类	22
+finally block	finally 块	try/catch 之后总会执行的代码块	22
+finally keyword	finally 关键字		22
+finalize()	finalize() 方法	垃圾回收前由垃圾回收器调用	22
+garbage collector	垃圾回收器		22
+type erasure	类型擦除	Java 泛型在编译期擦除类型参数	22
+parameterized type	参数化类型	如 List<String>	22
+type parameter	类型参数	如 MyClass<Foo> 中的 Foo	22
+byte code	字节码		22
+syntactic sugar	语法糖		22
+static variable	静态变量		22
+primitive type	基本类型	如 int、double	22
+access modifier	访问修饰符	public/private 等	22
+object reflection	对象反射	运行时检视并操作类与对象	22
+lambda expression	Lambda 表达式	Java 8 引入	22
+predicate	谓词	java.util.function.Predicate	22
+thread safety	线程安全	多线程访问共享数据而不出错的性质	24
+lock ownership	锁的所有权	Java 中锁归执行加锁的那个线程所有	24
+synchronized method	同步方法	用 synchronized 修饰的方法，同一实例同时只能有一个在执行	24
+ReentrantLock	可重入锁	Java 的可重入锁实现，代码中保留原文	24
+multithreaded	多线程		24
+single threaded	单线程		24
+complement	补数	两数之和问题中的 z - x	25
+pairs with sum	求和为定值的数对	题 16.24 标题	25
+LRU cache	LRU 缓存	最近最少使用缓存，题 16.25 标题	25
+least recently used	最近最少使用	LRU 的淘汰依据	25
+evict	淘汰	容量满时移除条目	25
+eviction	淘汰	同上，名词形式	25
+timestamp	时间戳		25
+calculator	计算器	题 16.26 标题	25
+arithmetic equation	算术等式	由正整数与 +、-、*、/ 组成的式子	25
+operator	运算符	代码标识符 Operator 保留原文	25
+term	项	表达式中的一个数及其前面的运算符	25
+cluster	簇	连续的乘除项组成的一组	25
+collapse	折叠	把栈顶两数与一个运算符归并成一个值	25
+priority	优先级	乘法/除法高于加法/减法	25
+parse	解析	把字符串转成数据结构	25
+word frequency	单词频率	单词在书中出现的次数	25
+single query	单次查询	只查一次的调用方式	25
+repetitive query	重复查询	反复多次的调用方式	25
+pre-processing	预处理	正式查询之前先建立索引或表	25
+in place	原地	不使用额外存储的交换/重排	25
+line segment	线段	由起点和终点确定的一段直线	25
+slope	斜率		25
+y-intercept	y 轴截距	直线与 y 轴交点的纵坐标	25
+point of intersection	交点		25
+tic-tac-toe	井字棋		25
+tic tac win	井字棋获胜	题 16.4 标题	25
+board	棋盘		25
+diagonal	对角线		25
+base 3	三进制		25
+ordinal	序号	枚举值的序号方法 ordinal()	25
+iterator	迭代器		25
+hard coded	硬编码		25
+add without plus	不用加号做加法	题 17.1 标题	26
+shuffle	洗牌		26
+perfect shuffle	完美洗牌	52! 种排列等概率	26
+random number generator	随机数生成器		26
+random set	随机集合	题 17.3 标题	26
+missing number	缺失的数字	题 17.4 标题	26
+least significant bit	最低有效位	LSB₁	26
+second least significant bit	次低有效位	LSB₂	26
+letters and numbers	字母与数字	题 17.5 标题	26
+subarray	子数组		26
+delta	差值	字母累计数与数字累计数之差	26
+Base Case and Build	基本情况与构建法	递归解题策略	26
+mutually exclusive	互斥的	两个事件永不同时发生	26
+load testing	负载测试	题 11.4	26
+making change	找零	题 8.11 凑零钱问题	26
+exponential backoff	指数回退	按 2、4、8、16 倍增试探	26
+domino	多米诺骨牌	题 6.3 棋盘覆盖	26
+XOR	异或	按位异或运算	26
+quart	夸脱	容量单位，题 6.5 水罐问题	26
+quarter	25 美分硬币	美国硬币，题 8.11	26
+nickel	5 美分硬币	美国硬币，题 8.11	26
+dime	10 美分硬币	美国硬币，题 8.11	26
+penny	1 美分硬币	美国硬币，题 8.11	26
+Get Next	取下一个	题 5.4 解答中的辅助函数名	26
+Get Previous	取上一个	题 5.4 解答中的辅助函数名	26
+Approach 2	思路二	书中对同一道题的第二种解题思路	26
+bit vector class	位向量类	自己实现的位向量	26
+quicksort	快速排序		26
+diving board	跳水板	16.11 题中的道具	26
+connected subgraph	连通子图		26
+precomputation	预处理	与 preprocessing 同义，统一译"预处理"	26
+preprocessing	预处理		26
+quadratic formula	求根公式		26
+circular linked list	循环链表		26
+wrapper method	包装方法		26
+plank	木板	16.11 题中的道具	26
+water cell	水格	16.19 题中的单元格	26
+bar	柱子	17.21 题中的柱状条	26
+fully reduced	完全化简	兑换方案已化简到只剩一种确定的凑法	17
+histogram	直方图	17.21 题中的柱状图	26
+wildcard	通配符	17.22 题中的通配形式	26
+synonym	同义词	17.7 题	26
+suffix	后缀	17.17 题	26
+longest increasing subsequence	最长递增子序列	17.8 题	26
+majority element	多数元素	partA 作“众数元素”，第 43 章正文作“多数元素”，建议统一为“多数元素”	26
+appointment	预约	17.16 题；与第 43 章正文一致	26
+percentile	百分位	17.14 题	26
+similarity	相似度	17.26 题	26
+document	文档	17.26 题	26
+short-circuit	短路	16.20 题，指提前终止搜索	26
